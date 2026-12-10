@@ -22,3 +22,7 @@ De esta forma, el sistema garantiza la entrega controlada y segura de alcohol en
 <img width="361" height="511" alt="Diagrama de estado drawio (1)" src="https://github.com/user-attachments/assets/df4ec0aa-a5b2-420a-a5f7-a5a0dfc7a125" />
 
 *El estado Cooldown impide que el dispensador entregue más de una dosis por la misma detección de mano. Durante este estado, se espera un tiempo mínimo hasta permitir un nuevo ciclo de dispensado.
+
+## Simulación en Proteus
+
+[![Ver Video](https://img.shields.io/badge/▶_Ver_Simulación_en_Proteus-Google_Drive-blue?style=for-the-badge)](https://drive.google.com/file/d/1aJM5qA1b4uoKcrvdoXvSEI3wVzFa_XWC/view?usp=sharing)
